@@ -1,5 +1,5 @@
 discord.py==2.6.3
-python-dotenv==1.0.0
+python-dotenv==1.2.2
 d20==1.1.2
 python-Levenshtein==0.27.1
 fuzzywuzzy==0.18.0
